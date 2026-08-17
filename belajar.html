@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Belajar | DIGITAL MUDA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="belajar.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="topbar">
+
+    <div class="topbar-inner">
+
+        <a href="../index.html" class="brand">
+            <span class="brand-icon">
+                <i class="fa-solid fa-lightbulb"></i>
+            </span>
+
+            <span>
+                DIGITAL<span>MUDA</span>
+            </span>
+        </a>
+
+        <div class="topbar-actions">
+
+            <button class="role-button" id="roleButton">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span id="roleText">Mode Murid</span>
+            </button>
+
+            <button class="profile-button">
+                <div class="profile-avatar">
+                    A
+                </div>
+
+                <span>Aisyah</span>
+
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= APP ================= -->
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+
+            <div class="sidebar-profile">
+
+                <div class="large-avatar" id="sidebarAvatar">
+                    A
+                </div>
+
+                <div>
+                    <strong id="sidebarName">
+                        Aisyah
+                    </strong>
+
+                    <small id="sidebarRole">
+                        Murid
+                    </small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+            <button
+                class="menu-item active"
+                data-page="dashboard"
+            >
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </button>
+
+            <button
+                class="menu-item"
+                data-page="kelas"
+            >
+                <i class="fa-solid fa-book-open"></i>
+                <span>Kelas Saya</span>
+            </button>
+
+            <button
+                class="menu-item"
+                data-page="tugas"
+            >
+                <i class="fa-solid fa-clipboard-check"></i>
+                <span>Tugas</span>
+
+                <span class="menu-badge">
+                    3
+                </span>
+            </button>
+
+            <button
+                class="menu-item"
+                data-page="kuis"
+            >
+                <i class="fa-solid fa-brain"></i>
+                <span>Kuis</span>
+            </button>
+
+            <button
+                class="menu-item"
+                data-page="diskusi"
+            >
+                <i class="fa-solid fa-comments"></i>
+                <span>Diskusi</span>
+            </button>
+
+            <button
+                class="menu-item"
+                data-page="progress"
+            >
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Progress Belajar</span>
+            </button>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html">
+                <i class="fa-solid fa-arrow-left"></i>
+                Kembali ke DIGITAL MUDA
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- MOBILE HEADER -->
+
+        <div class="mobile-header">
+
+            <button id="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <strong>
+                DIGITAL MUDA
+            </strong>
+
+        </div>
+
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <section
+            class="page active"
+            id="dashboardPage"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <div class="eyebrow">
+                        RUANG BELAJAR
+                    </div>
+
+                    <h1>
+                        Selamat datang,
+                        <span id="welcomeName">
+                            Aisyah
+                        </span> 👋
+                    </h1>
+
+                    <p>
+                        Belajar bersama, berkembang bersama.
+                        Mari lanjutkan perjalanan belajarmu hari ini.
+                    </p>
+
+                </div>
+
+                <button
+                    class="primary-button"
+                    id="joinClassButton"
+                >
+                    <i class="fa-solid fa-plus"></i>
+                    Gabung Kelas
+                </button>
+
+            </div>
+
+
+            <!-- STAT CARDS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card blue">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+
+                    <div>
+                        <span>Kelas Saya</span>
+                        <strong id="classCount">3</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card green">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Tugas Selesai</span>
+                        <strong id="taskComplete">12</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card purple">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <div>
+                        <span>Kuis Selesai</span>
+                        <strong id="quizComplete">8</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card orange">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <div>
+                        <span>Nilai Rata-rata</span>
+                        <strong>87</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTENT GRID -->
+
+            <div class="content-grid">
+
+                <!-- PROGRESS -->
+
+                <div class="panel progress-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-label">
+                                PERKEMBANGAN
+                            </span>
+
+                            <h2>
+                                Progress Belajar
+                            </h2>
+                        </div>
+
+                        <button
+                            class="text-button"
+                            data-page="progress"
+                        >
+                            Lihat semua
+                        </button>
+
+                    </div>
+
+
+                    <div class="overall-progress">
+
+                        <div class="progress-number">
+                            <strong>78%</strong>
+                            <span>Progress keseluruhan</span>
+                        </div>
+
+                        <div class="progress-bar large">
+                            <span style="width:78%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="subject-progress">
+
+                        <div class="subject-row">
+
+                            <div>
+                                <strong>🧬 Biologi XI</strong>
+                                <small>8 dari 10 materi</small>
+                            </div>
+
+                            <span>80%</span>
+
+                        </div>
+
+                        <div class="progress-bar">
+                            <span style="width:80%"></span>
+                        </div>
+
+
+                        <div class="subject-row">
+
+                            <div>
+                                <strong>📐 Matematika XI</strong>
+                                <small>7 dari 10 materi</small>
+                            </div>
+
+                            <span>70%</span>
+
+                        </div>
+
+                        <div class="progress-bar purple-progress">
+                            <span style="width:70%"></span>
+                        </div>
+
+
+                        <div class="subject-row">
+
+                            <div>
+                                <strong>💻 Informatika XI</strong>
+                                <small>9 dari 10 materi</small>
+                            </div>
+
+                            <span>90%</span>
+
+                        </div>
+
+                        <div class="progress-bar green-progress">
+                            <span style="width:90%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- UPCOMING -->
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-label">
+                                MENDATANG
+                            </span>
+
+                            <h2>
+                                Aktivitas
+                            </h2>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity-list">
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon red">
+                                <i class="fa-solid fa-file-pen"></i>
+                            </div>
+
+                            <div class="activity-info">
+
+                                <strong>
+                                    Tugas Ekosistem
+                                </strong>
+
+                                <small>
+                                    Biologi XI · Besok
+                                </small>
+
+                            </div>
+
+                            <button
+                                class="small-button"
+                                onclick="openTask('Tugas Ekosistem')"
+                            >
+                                Kerjakan
+                            </button>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon yellow">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+
+                            <div class="activity-info">
+
+                                <strong>
+                                    Quiz Ekosistem
+                                </strong>
+
+                                <small>
+                                    Biologi XI · Jumat
+                                </small>
+
+                            </div>
+
+                            <button
+                                class="small-button"
+                                onclick="startQuiz()"
+                            >
+                                Mulai
+                            </button>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon blue">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+
+                            <div class="activity-info">
+
+                                <strong>
+                                    Belajar Bersama
+                                </strong>
+
+                                <small>
+                                    Matematika · 14.00 WIB
+                                </small>
+
+                            </div>
+
+                            <button
+                                class="small-button"
+                                onclick="startStudySession()"
+                            >
+                                Ikuti
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLASSES -->
+
+            <div class="section-title-row">
+
+                <div>
+
+                    <span class="panel-label">
+                        KELAS SAYA
+                    </span>
+
+                    <h2>
+                        Lanjutkan Belajar
+                    </h2>
+
+                </div>
+
+                <button
+                    class="text-button"
+                    data-page="kelas"
+                >
+                    Semua kelas →
+                </button>
+
+            </div>
+
+
+            <div
+                class="class-grid"
+                id="classGrid"
+            >
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= KELAS ================= -->
+
+        <section
+            class="page"
+            id="kelasPage"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <div class="eyebrow">
+                        PEMBELAJARAN
+                    </div>
+
+                    <h1>
+                        Kelas Saya
+                    </h1>
+
+                    <p>
+                        Temukan semua kelas dan materi pembelajaranmu.
+                    </p>
+
+                </div>
+
+                <button
+                    class="primary-button"
+                    id="joinClassButton2"
+                >
+                    <i class="fa-solid fa-plus"></i>
+                    Gabung Kelas
+                </button>
+
+            </div>
+
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="classSearch"
+                    placeholder="Cari kelas, guru, atau mata pelajaran..."
+                >
+
+            </div>
+
+
+            <div
+                class="class-grid large-grid"
+                id="allClassGrid"
+            >
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TUGAS ================= -->
+
+        <section
+            class="page"
+            id="tugasPage"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <div class="eyebrow">
+                        TUGAS
+                    </div>
+
+                    <h1>
+                        Tugas Saya
+                    </h1>
+
+                    <p>
+                        Selesaikan tugas dan kumpulkan tepat waktu.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="task-tabs">
+
+                <button class="task-tab active">
+                    Semua
+                </button>
+
+                <button class="task-tab">
+                    Belum selesai
+                </button>
+
+                <button class="task-tab">
+                    Selesai
+                </button>
+
+            </div>
+
+
+            <div class="task-list">
+
+                <div class="task-card">
+
+                    <div class="task-status urgent">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div class="task-content">
+
+                        <span class="subject-tag">
+                            BIOLOGI XI
+                        </span>
+
+                        <h3>
+                            Tugas Ekosistem
+                        </h3>
+
+                        <p>
+                            Jelaskan hubungan antara komponen biotik
+                            dan abiotik dalam sebuah ekosistem.
+                        </p>
+
+                        <small>
+                            <i class="fa-solid fa-calendar"></i>
+                            Deadline: Besok
+                        </small>
+
+                    </div>
+
+                    <button
+                        class="primary-button small"
+                        onclick="openTask('Tugas Ekosistem')"
+                    >
+                        Kerjakan
+                    </button>
+
+                </div>
+
+
+                <div class="task-card">
+
+                    <div class="task-status normal">
+                        <i class="fa-solid fa-file"></i>
+                    </div>
+
+                    <div class="task-content">
+
+                        <span class="subject-tag purple-tag">
+                            MATEMATIKA XI
+                        </span>
+
+                        <h3>
+                            Persamaan Kuadrat
+                        </h3>
+
+                        <p>
+                            Kerjakan latihan soal halaman 45 nomor 1–10.
+                        </p>
+
+                        <small>
+                            <i class="fa-solid fa-calendar"></i>
+                            Deadline: 3 hari lagi
+                        </small>
+
+                    </div>
+
+                    <button
+                        class="primary-button small"
+                        onclick="openTask('Persamaan Kuadrat')"
+                    >
+                        Kerjakan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= KUIS ================= -->
+
+        <section
+            class="page"
+            id="kuisPage"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <div class="eyebrow">
+                        EVALUASI
+                    </div>
+
+                    <h1>
+                        Kuis
+                    </h1>
+
+                    <p>
+                        Uji pemahamanmu melalui kuis interaktif.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="quiz-grid">
+
+                <div class="quiz-card">
+
+                    <div class="quiz-cover blue-cover">
+                        🧬
+                    </div>
+
+                    <div class="quiz-body">
+
+                        <span>
+                            BIOLOGI XI
+                        </span>
+
+                        <h3>
+                            Quiz Ekosistem
+                        </h3>
+
+                        <p>
+                            10 pertanyaan · ±10 menit
+                        </p>
+
+                        <button
+                            class="primary-button full"
+                            onclick="startQuiz()"
+                        >
+                            Mulai Quiz
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="quiz-card">
+
+                    <div class="quiz-cover purple-cover">
+                        📐
+                    </div>
+
+                    <div class="quiz-body">
+
+                        <span>
+                            MATEMATIKA XI
+                        </span>
+
+                        <h3>
+                            Persamaan Kuadrat
+                        </h3>
+
+                        <p>
+                            10 pertanyaan · ±15 menit
+                        </p>
+
+                        <button
+                            class="primary-button full"
+                            onclick="startMathQuiz()"
+                        >
+                            Mulai Quiz
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DISKUSI ================= -->
+
+        <section
+            class="page"
+            id="diskusiPage"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <div class="eyebrow">
+                        KOLABORASI
+                    </div>
+
+                    <h1>
+                        Ruang Diskusi
+                    </h1>
+
+                    <p>
+                        Bertanya, berbagi ide, dan belajar bersama.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="discussion-layout">
+
+                <div class="discussion-main">
+
+                    <div class="discussion-header">
+
+                        <div>
+                            <strong>
+                                💬 Biologi XI
+                            </strong>
+
+                            <small>
+                                32 anggota
+                            </small>
+                        </div>
+
+                        <span class="online">
+                            ● 8 online
+                        </span>
+
+                    </div>
+
+
+                    <div
+                        class="messages"
+                        id="messages"
+                    >
+
+                        <div class="message teacher">
+
+                            <div class="message-avatar">
+                                S
+                            </div>
+
+                            <div>
+
+                                <div class="message-name">
+                                    Ibu Siti
+                                    <span>Guru</span>
+                                </div>
+
+                                <div class="message-bubble">
+                                    Selamat pagi semuanya! Ada yang
+                                    ingin ditanyakan tentang materi
+                                    ekosistem?
+                                </div>
+
+                                <small>
+                                    08:15
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="message">
+
+                            <div class="message-avatar student">
+                                A
+                            </div>
+
+                            <div>
+
+                                <div class="message-name">
+                                    Aisyah
+                                </div>
+
+                                <div class="message-bubble">
+                                    Bu, saya masih bingung membedakan
+                                    rantai makanan dan jaring-jaring makanan.
+                                </div>
+
+                                <small>
+                                    08:20
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <form
+                        class="message-form"
+                        id="messageForm"
+                    >
+
+                        <input
+                            type="text"
+                            id="messageInput"
+                            placeholder="Tulis pertanyaan atau pesan..."
+                            autocomplete="off"
+                        >
+
+                        <button type="submit">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <div class="discussion-info">
+
+                    <div class="panel">
+
+                        <span class="panel-label">
+                            KELAS
+                        </span>
+
+                        <h3>
+                            Biologi XI
+                        </h3>
+
+                        <p>
+                            Belajar bersama Ibu Siti.
+                        </p>
+
+                        <div class="member-count">
+                            <div class="avatars">
+                                <span>A</span>
+                                <span>B</span>
+                                <span>C</span>
+                                <span>+</span>
+                            </div>
+
+                            <small>
+                                32 siswa
+                            </small>
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="study-together-button"
+                        onclick="startStudySession()"
+                    >
+                        <i class="fa-solid fa-video"></i>
+
+                        <div>
+                            <strong>
+                                Belajar Bersama
+                            </strong>
+
+                            <small>
+                                Mulai sesi belajar
+                            </small>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROGRESS ================= -->
+
+        <section
+            class="page"
+            id="progressPage"
+        >
+
+            <div class="page-header">
+
+                <div>
+
+                    <div class="eyebrow">
+                        PERKEMBANGAN
+                    </div>
+
+                    <h1>
+                        Progress Belajar
+                    </h1>
+
+                    <p>
+                        Pantau perkembangan belajarmu.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="progress-summary">
+
+                <div class="progress-score">
+
+                    <div class="circle-progress">
+                        <span>78%</span>
+                    </div>
+
+                    <div>
+                        <span>Total Progress</span>
+                        <strong>Terus semangat! 🚀</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="score-stat">
+                    <span>Materi</span>
+                    <strong>24 / 30</strong>
+                </div>
+
+                <div class="score-stat">
+                    <span>Tugas</span>
+                    <strong>12 / 15</strong>
+                </div>
+
+                <div class="score-stat">
+                    <span>Kuis</span>
+                    <strong>8 / 10</strong>
+                </div>
+
+            </div>
+
+
+            <div class="panel progress-detail">
+
+                <div class="panel-header">
+
+                    <div>
+                        <span class="panel-label">
+                            PER MATA PELAJARAN
+                        </span>
+
+                        <h2>
+                            Perkembangan Kelas
+                        </h2>
+                    </div>
+
+                </div>
+
+
+                <div class="detail-progress">
+
+                    <div class="detail-row">
+
+                        <div class="detail-info">
+                            <strong>🧬 Biologi XI</strong>
+                            <span>80%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span style="width:80%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <div class="detail-info">
+                            <strong>📐 Matematika XI</strong>
+                            <span>70%</span>
+                        </div>
+
+                        <div class="progress-bar purple-progress">
+                            <span style="width:70%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <div class="detail-info">
+                            <strong>💻 Informatika XI</strong>
+                            <span>90%</span>
+                        </div>
+
+                        <div class="progress-bar green-progress">
+                            <span style="width:90%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ================= JOIN CLASS MODAL ================= -->
+
+<div
+    class="modal"
+    id="joinModal"
+>
+
+    <div class="modal-box">
+
+        <button
+            class="modal-close"
+            data-close
+        >
+            ×
+        </button>
+
+        <div class="modal-icon">
+            <i class="fa-solid fa-door-open"></i>
+        </div>
+
+        <h2>
+            Gabung Kelas
+        </h2>
+
+        <p>
+            Masukkan kode kelas yang diberikan oleh guru.
+        </p>
+
+        <input
+            type="text"
+            id="classCode"
+            placeholder="Contoh: BIO-XI-2026"
+        >
+
+        <button
+            class="primary-button full"
+            id="confirmJoin"
+        >
+            Gabung Sekarang
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= TASK MODAL ================= -->
+
+<div
+    class="modal"
+    id="taskModal"
+>
+
+    <div class="modal-box large-modal">
+
+        <button
+            class="modal-close"
+            data-close
+        >
+            ×
+        </button>
+
+        <span class="subject-tag">
+            BIOLOGI XI
+        </span>
+
+        <h2 id="taskTitle">
+            Tugas Ekosistem
+        </h2>
+
+        <p>
+            Jelaskan hubungan antara komponen biotik dan abiotik
+            dalam sebuah ekosistem.
+        </p>
+
+        <div class="answer-area">
+
+            <label>
+                Jawaban kamu
+            </label>
+
+            <textarea
+                id="taskAnswer"
+                placeholder="Tulis jawabanmu di sini..."
+            ></textarea>
+
+        </div>
+
+        <button
+            class="primary-button full"
+            id="submitTask"
+        >
+            <i class="fa-solid fa-paper-plane"></i>
+            Kumpulkan Tugas
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= QUIZ MODAL ================= -->
+
+<div
+    class="modal"
+    id="quizModal"
+>
+
+    <div class="modal-box quiz-modal">
+
+        <button
+            class="modal-close"
+            data-close
+        >
+            ×
+        </button>
+
+        <div class="quiz-top">
+
+            <span id="quizSubject">
+                BIOLOGI XI
+            </span>
+
+            <strong>
+                Soal <span id="questionNumber">1</span>/5
+            </strong>
+
+        </div>
+
+
+        <div class="quiz-progress">
+            <span id="quizProgress"></span>
+        </div>
+
+
+        <h2 id="questionText">
+            Apa yang dimaksud dengan ekosistem?
+        </h2>
+
+
+        <div
+            class="answer-options"
+            id="answerOptions"
+        >
+
+        </div>
+
+
+        <button
+            class="primary-button full"
+            id="nextQuestion"
+            disabled
+        >
+            Jawaban Berikutnya
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= STUDY TOGETHER MODAL ================= -->
+
+<div
+    class="modal"
+    id="studyModal"
+>
+
+    <div class="modal-box study-modal">
+
+        <button
+            class="modal-close"
+            data-close
+        >
+            ×
+        </button>
+
+        <div class="live-badge">
+            <span></span>
+            LIVE
+        </div>
+
+        <h2>
+            Belajar Bersama
+        </h2>
+
+        <p>
+            Ekosistem — Biologi XI
+        </p>
+
+
+        <div class="live-classroom">
+
+            <div class="presentation">
+
+                <div class="presentation-top">
+                    <span>Materi sedang dibagikan</span>
+
+                    <span>
+                        👩‍🏫 Ibu Siti
+                    </span>
+                </div>
+
+                <div class="presentation-content">
+
+                    <div class="tree-icon">
+                        🌳
+                    </div>
+
+                    <h3>
+                        EKOSISTEM
+                    </h3>
+
+                    <p>
+                        Interaksi antara makhluk hidup dengan
+                        lingkungan di sekitarnya.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="live-sidebar">
+
+                <strong>
+                    👥 Sedang belajar
+                </strong>
+
+                <div class="live-students">
+
+                    <div>
+                        <span>A</span>
+                        Aisyah
+                    </div>
+
+                    <div>
+                        <span>B</span>
+                        Budi
+                    </div>
+
+                    <div>
+                        <span>C</span>
+                        Citra
+                    </div>
+
+                    <div>
+                        <span>D</span>
+                        Dimas
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="live-actions">
+
+            <button onclick="showToast('Fitur angkat tangan aktif!')">
+                🙋
+                Angkat Tangan
+            </button>
+
+            <button onclick="showToast('Quiz live akan segera dimulai!')">
+                🧠
+                Quiz Live
+            </button>
+
+            <button onclick="showToast('Polling berhasil dibuat!')">
+                📊
+                Polling
+            </button>
+
+            <button onclick="showToast('Kamera dinyalakan!')">
+                📹
+                Kamera
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= TOAST ================= -->
+
+<div
+    class="toast"
+    id="toast"
+>
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastText">
+        Berhasil!
+    </span>
+</div>
+
+
+<script src="belajar.js"></script>
+
+</body>
+</html>
